@@ -1,0 +1,22 @@
+{
+    "builds": [
+        {
+            "src": "instant.py",
+            "use": "@vercel/python"
+        },
+        {
+            "src": "env_instant.py",
+            "use": "@vercel/python"
+        }
+    ],
+    "routes": [
+        {
+            "src": "/",
+            "dest": "instant.py"
+        },
+        {
+            "src": "/env",
+            "dest": "env_instant.py"
+        }
+    ]
+}
